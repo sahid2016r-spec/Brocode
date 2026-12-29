@@ -1,0 +1,6 @@
+tools/screenshots/
+.env*
+*.sqlite*
+.wrangler/
+dist/
+node_modules/
